@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Portfolio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1>{{ profile[1] }}</h1>
+
+<h3>{{ profile[2] }}</h3>
+<hr>
+
+
+
+<br>
+
+<h4 id="greeting"></h4>
+<hr>
+
+<a href="/about">About</a>
+
+|
+<a href="/projects">Projects</a>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+<hr>
+<form>
+
+    <h3>Əlaqə Forması</h3>
+
+    <label>Ad:</label><br>
+    <input type="text" placeholder="Adınızı daxil edin">
+    <br><br>
+
+    <label>Email:</label><br>
+    <input type="email" placeholder="Emailinizi daxil edin">
+    <br><br>
+
+    <label>Mesaj:</label><br>
+    <textarea rows="5" cols="30" placeholder="Mesajınızı yazın"></textarea>
+    <br><br>
+
+    <button type="submit">Göndər</button>
+
+</form>
+
+<button id="topBtn" onclick="topFunction()">↑ Yuxarı</button>
+
+<script src="script.js"></script>
+
+<div class="line"> <hr> </div>
+
+
+</body>
+
+</html>

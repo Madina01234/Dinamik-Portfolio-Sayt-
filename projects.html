@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Projects</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1>Layihələrim</h1>
+
+{% for project in projects %}
+
+<div class="project">
+
+    <h2>{{ project[1] }}</h2>
+
+    <p>{{ project[2] }}</p>
+
+</div>
+
+{% endfor %}
+
+<br>
+
+<a href="/">Home</a>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+<div class="line"> <hr> </div>
+
+</body>
+
+</html>
